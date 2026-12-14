@@ -1,0 +1,29 @@
+{
+  "backend_name": "ibm_kawasaki",
+  "repetitions": 10,
+  "options": {
+    "resilience": {
+      "measure_mitigation": true,
+      "zne_mitigation": true,
+      "pec_mitigation": false,
+      "zne": {
+        "noise_factors": [
+          1,
+          3,
+          5
+        ],
+        "extrapolator": [
+          "exponential",
+          "linear"
+        ]
+      }
+    },
+    "twirling": {
+      "enable_gates": true,
+      "enable_measure": true
+    },
+    "dynamical_decoupling": {
+      "enable": false
+    }
+  }
+}
